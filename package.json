@@ -1,0 +1,7 @@
+{
+    "name": "totalservice", 
+    "version": "1.0.0",
+    "scripts": {
+      "build": "mkdir -p public && find . -maxdepth 1 -name '*.html' -exec cp {} public/ \\;"
+    }
+  }
